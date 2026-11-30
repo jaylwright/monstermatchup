@@ -1,14 +1,17 @@
-# Stage 1: Build the MatchupIQ React/Vite frontend
+# Stage 1: Build the MonsterMatchup React/Vite frontend
 FROM node:22-slim AS frontend-build
 WORKDIR /app/frontend
-COPY frontend/package*.json ./
-RUN npm ci
+COPY frontend/package.json ./
+RUN npm install
 COPY frontend/ ./
 RUN npm run build
 
-# Stage 2: Lightweight Python FastAPI + ML runtime
-FROM python:3.12-slim
+# Stage 2: Lightweight Python 3.14 FastAPI + ML runtime (matches trained model & wheels)
+FROM python:3.14-slim
 WORKDIR /app
+
+# libgomp1 is required by LightGBM on Debian slim
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
 
 # Install runtime dependencies
 COPY backend/requirements.txt ./backend/requirements.txt
