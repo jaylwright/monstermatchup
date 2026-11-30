@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+backend/data/monstermatchup.db
+
+# Exclude bulky raw seasonal training downloads (keep compact runtime parquet & model artifacts!)
+backend/data/pbp_*.parquet
+backend/data/player_stats_*.parquet
+backend/data/team_stats_*.parquet
+backend/data/snap_counts_*.parquet
+backend/data/injuries_*.parquet
+backend/data/depth_charts_*.parquet
+backend/data/schedules.csv

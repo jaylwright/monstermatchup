@@ -1,0 +1,4037 @@
+{
+  "nflverse": {
+    "schedules": {
+      "name": "schedules",
+      "available": true,
+      "rows": 2232,
+      "column_count": 46,
+      "seasons": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "columns": [
+        {
+          "name": "game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "season",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_type",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "week",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gameday",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "weekday",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gametime",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_score",
+          "dtype": "float64",
+          "null_pct": 4.7
+        },
+        {
+          "name": "home_team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "home_score",
+          "dtype": "float64",
+          "null_pct": 4.7
+        },
+        {
+          "name": "location",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "result",
+          "dtype": "float64",
+          "null_pct": 4.7
+        },
+        {
+          "name": "total",
+          "dtype": "float64",
+          "null_pct": 4.7
+        },
+        {
+          "name": "overtime",
+          "dtype": "float64",
+          "null_pct": 4.7
+        },
+        {
+          "name": "old_game_id",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gsis",
+          "dtype": "float64",
+          "null_pct": 4.2
+        },
+        {
+          "name": "nfl_detail_id",
+          "dtype": "str",
+          "null_pct": 87.8
+        },
+        {
+          "name": "pfr",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pff",
+          "dtype": "float64",
+          "null_pct": 45.7
+        },
+        {
+          "name": "espn",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "ftn",
+          "dtype": "float64",
+          "null_pct": 12.8
+        },
+        {
+          "name": "away_rest",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "home_rest",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_moneyline",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "home_moneyline",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "spread_line",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "away_spread_odds",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "home_spread_odds",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "total_line",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "under_odds",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "over_odds",
+          "dtype": "float64",
+          "null_pct": 3.7
+        },
+        {
+          "name": "div_game",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "roof",
+          "dtype": "str",
+          "null_pct": 0.7
+        },
+        {
+          "name": "surface",
+          "dtype": "str",
+          "null_pct": 6.6
+        },
+        {
+          "name": "temp",
+          "dtype": "float64",
+          "null_pct": 44.2
+        },
+        {
+          "name": "wind",
+          "dtype": "float64",
+          "null_pct": 44.2
+        },
+        {
+          "name": "away_qb_id",
+          "dtype": "str",
+          "null_pct": 3.5
+        },
+        {
+          "name": "home_qb_id",
+          "dtype": "str",
+          "null_pct": 3.5
+        },
+        {
+          "name": "away_qb_name",
+          "dtype": "str",
+          "null_pct": 3.5
+        },
+        {
+          "name": "home_qb_name",
+          "dtype": "str",
+          "null_pct": 3.5
+        },
+        {
+          "name": "away_coach",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "home_coach",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "referee",
+          "dtype": "str",
+          "null_pct": 9.3
+        },
+        {
+          "name": "stadium_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "stadium",
+          "dtype": "str",
+          "null_pct": 0.0
+        }
+      ],
+      "all_seasons_range": [
+        1999,
+        2026
+      ]
+    },
+    "pbp": {
+      "name": "pbp",
+      "available": true,
+      "rows": 98263,
+      "column_count": 372,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "columns": [
+        {
+          "name": "play_id",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "old_game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "home_team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "season_type",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "week",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "posteam",
+          "dtype": "str",
+          "null_pct": 5.5
+        },
+        {
+          "name": "posteam_type",
+          "dtype": "str",
+          "null_pct": 5.5
+        },
+        {
+          "name": "defteam",
+          "dtype": "str",
+          "null_pct": 5.5
+        },
+        {
+          "name": "side_of_field",
+          "dtype": "str",
+          "null_pct": 7.3
+        },
+        {
+          "name": "yardline_100",
+          "dtype": "float64",
+          "null_pct": 7.2
+        },
+        {
+          "name": "game_date",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "quarter_seconds_remaining",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "half_seconds_remaining",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_seconds_remaining",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_half",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "quarter_end",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "drive",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "sp",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "qtr",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "down",
+          "dtype": "float64",
+          "null_pct": 16.3
+        },
+        {
+          "name": "goal_to_go",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "time",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "yrdln",
+          "dtype": "str",
+          "null_pct": 0.7
+        },
+        {
+          "name": "ydstogo",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "ydsnet",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "desc",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "play_type",
+          "dtype": "str",
+          "null_pct": 2.9
+        },
+        {
+          "name": "yards_gained",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "shotgun",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "no_huddle",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "qb_dropback",
+          "dtype": "float64",
+          "null_pct": 2.9
+        },
+        {
+          "name": "qb_kneel",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "qb_spike",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "qb_scramble",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pass_length",
+          "dtype": "str",
+          "null_pct": 62.6
+        },
+        {
+          "name": "pass_location",
+          "dtype": "str",
+          "null_pct": 62.6
+        },
+        {
+          "name": "air_yards",
+          "dtype": "float64",
+          "null_pct": 62.4
+        },
+        {
+          "name": "yards_after_catch",
+          "dtype": "float64",
+          "null_pct": 75.7
+        },
+        {
+          "name": "run_location",
+          "dtype": "str",
+          "null_pct": 69.8
+        },
+        {
+          "name": "run_gap",
+          "dtype": "str",
+          "null_pct": 77.6
+        },
+        {
+          "name": "field_goal_result",
+          "dtype": "str",
+          "null_pct": 97.7
+        },
+        {
+          "name": "kick_distance",
+          "dtype": "float64",
+          "null_pct": 84.8
+        },
+        {
+          "name": "extra_point_result",
+          "dtype": "str",
+          "null_pct": 97.3
+        },
+        {
+          "name": "two_point_conv_result",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "home_timeouts_remaining",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_timeouts_remaining",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "timeout",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "timeout_team",
+          "dtype": "str",
+          "null_pct": 95.5
+        },
+        {
+          "name": "td_team",
+          "dtype": "str",
+          "null_pct": 97.0
+        },
+        {
+          "name": "td_player_name",
+          "dtype": "str",
+          "null_pct": 97.0
+        },
+        {
+          "name": "td_player_id",
+          "dtype": "str",
+          "null_pct": 97.0
+        },
+        {
+          "name": "posteam_timeouts_remaining",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "defteam_timeouts_remaining",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "total_home_score",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_score",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "posteam_score",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "defteam_score",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "score_differential",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "posteam_score_post",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "defteam_score_post",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "score_differential_post",
+          "dtype": "float64",
+          "null_pct": 5.5
+        },
+        {
+          "name": "no_score_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "opp_fg_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "opp_safety_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "opp_td_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "safety_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "td_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "extra_point_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "two_point_conversion_prob",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "ep",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "epa",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "total_home_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_rush_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_rush_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_pass_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_pass_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "air_epa",
+          "dtype": "float64",
+          "null_pct": 62.6
+        },
+        {
+          "name": "yac_epa",
+          "dtype": "float64",
+          "null_pct": 62.6
+        },
+        {
+          "name": "comp_air_epa",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "comp_yac_epa",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "total_home_comp_air_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_comp_air_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_comp_yac_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_comp_yac_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_raw_air_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_raw_air_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_raw_yac_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_raw_yac_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "wp",
+          "dtype": "float64",
+          "null_pct": 0.6
+        },
+        {
+          "name": "def_wp",
+          "dtype": "float64",
+          "null_pct": 0.6
+        },
+        {
+          "name": "home_wp",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_wp",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "wpa",
+          "dtype": "float64",
+          "null_pct": 1.5
+        },
+        {
+          "name": "vegas_wpa",
+          "dtype": "float64",
+          "null_pct": 1.5
+        },
+        {
+          "name": "vegas_home_wpa",
+          "dtype": "float64",
+          "null_pct": 0.6
+        },
+        {
+          "name": "home_wp_post",
+          "dtype": "float64",
+          "null_pct": 7.1
+        },
+        {
+          "name": "away_wp_post",
+          "dtype": "float64",
+          "null_pct": 7.1
+        },
+        {
+          "name": "vegas_wp",
+          "dtype": "float64",
+          "null_pct": 0.6
+        },
+        {
+          "name": "vegas_home_wp",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_rush_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_rush_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_pass_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_pass_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "air_wpa",
+          "dtype": "float64",
+          "null_pct": 62.6
+        },
+        {
+          "name": "yac_wpa",
+          "dtype": "float64",
+          "null_pct": 62.6
+        },
+        {
+          "name": "comp_air_wpa",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "comp_yac_wpa",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "total_home_comp_air_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_comp_air_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_comp_yac_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_comp_yac_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_raw_air_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_raw_air_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_home_raw_yac_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_away_raw_yac_wpa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "punt_blocked",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "first_down_rush",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "first_down_pass",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "first_down_penalty",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "third_down_converted",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "third_down_failed",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fourth_down_converted",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fourth_down_failed",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "incomplete_pass",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "touchback",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "interception",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "punt_inside_twenty",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "punt_in_endzone",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "punt_out_of_bounds",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "punt_downed",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "punt_fair_catch",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "kickoff_inside_twenty",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "kickoff_in_endzone",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "kickoff_out_of_bounds",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "kickoff_downed",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "kickoff_fair_catch",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fumble_forced",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fumble_not_forced",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fumble_out_of_bounds",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "solo_tackle",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "safety",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "penalty",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "tackled_for_loss",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fumble_lost",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "own_kickoff_recovery",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "own_kickoff_recovery_td",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "qb_hit",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "rush_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "pass_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "sack",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "touchdown",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "pass_touchdown",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "rush_touchdown",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "return_touchdown",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "extra_point_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "two_point_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "field_goal_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "kickoff_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "punt_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "fumble",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "complete_pass",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "assist_tackle",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "lateral_reception",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "lateral_rush",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "lateral_return",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "lateral_recovery",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "passer_player_id",
+          "dtype": "str",
+          "null_pct": 59.4
+        },
+        {
+          "name": "passer_player_name",
+          "dtype": "str",
+          "null_pct": 59.4
+        },
+        {
+          "name": "passing_yards",
+          "dtype": "float64",
+          "null_pct": 75.7
+        },
+        {
+          "name": "receiver_player_id",
+          "dtype": "str",
+          "null_pct": 63.9
+        },
+        {
+          "name": "receiver_player_name",
+          "dtype": "str",
+          "null_pct": 63.9
+        },
+        {
+          "name": "receiving_yards",
+          "dtype": "float64",
+          "null_pct": 75.7
+        },
+        {
+          "name": "rusher_player_id",
+          "dtype": "str",
+          "null_pct": 68.6
+        },
+        {
+          "name": "rusher_player_name",
+          "dtype": "str",
+          "null_pct": 68.6
+        },
+        {
+          "name": "rushing_yards",
+          "dtype": "float64",
+          "null_pct": 68.7
+        },
+        {
+          "name": "lateral_receiver_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_receiver_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_receiving_yards",
+          "dtype": "float64",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_rusher_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_rusher_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_rushing_yards",
+          "dtype": "float64",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_sack_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_sack_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "interception_player_id",
+          "dtype": "str",
+          "null_pct": 99.2
+        },
+        {
+          "name": "interception_player_name",
+          "dtype": "str",
+          "null_pct": 99.2
+        },
+        {
+          "name": "lateral_interception_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_interception_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "punt_returner_player_id",
+          "dtype": "str",
+          "null_pct": 97.1
+        },
+        {
+          "name": "punt_returner_player_name",
+          "dtype": "str",
+          "null_pct": 97.1
+        },
+        {
+          "name": "lateral_punt_returner_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_punt_returner_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "kickoff_returner_player_name",
+          "dtype": "str",
+          "null_pct": 96.8
+        },
+        {
+          "name": "kickoff_returner_player_id",
+          "dtype": "str",
+          "null_pct": 96.8
+        },
+        {
+          "name": "lateral_kickoff_returner_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "lateral_kickoff_returner_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "punter_player_id",
+          "dtype": "str",
+          "null_pct": 95.8
+        },
+        {
+          "name": "punter_player_name",
+          "dtype": "str",
+          "null_pct": 95.8
+        },
+        {
+          "name": "kicker_player_name",
+          "dtype": "str",
+          "null_pct": 89.0
+        },
+        {
+          "name": "kicker_player_id",
+          "dtype": "str",
+          "null_pct": 89.0
+        },
+        {
+          "name": "own_kickoff_recovery_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "own_kickoff_recovery_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "blocked_player_id",
+          "dtype": "str",
+          "null_pct": 99.9
+        },
+        {
+          "name": "blocked_player_name",
+          "dtype": "str",
+          "null_pct": 99.9
+        },
+        {
+          "name": "tackle_for_loss_1_player_id",
+          "dtype": "str",
+          "null_pct": 94.4
+        },
+        {
+          "name": "tackle_for_loss_1_player_name",
+          "dtype": "str",
+          "null_pct": 94.4
+        },
+        {
+          "name": "tackle_for_loss_2_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "tackle_for_loss_2_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "qb_hit_1_player_id",
+          "dtype": "str",
+          "null_pct": 93.8
+        },
+        {
+          "name": "qb_hit_1_player_name",
+          "dtype": "str",
+          "null_pct": 93.8
+        },
+        {
+          "name": "qb_hit_2_player_id",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "qb_hit_2_player_name",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "forced_fumble_player_1_team",
+          "dtype": "str",
+          "null_pct": 99.1
+        },
+        {
+          "name": "forced_fumble_player_1_player_id",
+          "dtype": "str",
+          "null_pct": 99.1
+        },
+        {
+          "name": "forced_fumble_player_1_player_name",
+          "dtype": "str",
+          "null_pct": 99.1
+        },
+        {
+          "name": "forced_fumble_player_2_team",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "forced_fumble_player_2_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "forced_fumble_player_2_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "solo_tackle_1_team",
+          "dtype": "str",
+          "null_pct": 58.5
+        },
+        {
+          "name": "solo_tackle_2_team",
+          "dtype": "str",
+          "null_pct": 99.9
+        },
+        {
+          "name": "solo_tackle_1_player_id",
+          "dtype": "str",
+          "null_pct": 58.5
+        },
+        {
+          "name": "solo_tackle_2_player_id",
+          "dtype": "str",
+          "null_pct": 99.9
+        },
+        {
+          "name": "solo_tackle_1_player_name",
+          "dtype": "str",
+          "null_pct": 58.5
+        },
+        {
+          "name": "solo_tackle_2_player_name",
+          "dtype": "str",
+          "null_pct": 99.9
+        },
+        {
+          "name": "assist_tackle_1_player_id",
+          "dtype": "str",
+          "null_pct": 82.1
+        },
+        {
+          "name": "assist_tackle_1_player_name",
+          "dtype": "str",
+          "null_pct": 82.1
+        },
+        {
+          "name": "assist_tackle_1_team",
+          "dtype": "str",
+          "null_pct": 82.1
+        },
+        {
+          "name": "assist_tackle_2_player_id",
+          "dtype": "str",
+          "null_pct": 85.4
+        },
+        {
+          "name": "assist_tackle_2_player_name",
+          "dtype": "str",
+          "null_pct": 85.4
+        },
+        {
+          "name": "assist_tackle_2_team",
+          "dtype": "str",
+          "null_pct": 85.4
+        },
+        {
+          "name": "assist_tackle_3_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "assist_tackle_3_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "assist_tackle_3_team",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "assist_tackle_4_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "assist_tackle_4_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "assist_tackle_4_team",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "tackle_with_assist",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "tackle_with_assist_1_player_id",
+          "dtype": "str",
+          "null_pct": 96.7
+        },
+        {
+          "name": "tackle_with_assist_1_player_name",
+          "dtype": "str",
+          "null_pct": 96.7
+        },
+        {
+          "name": "tackle_with_assist_1_team",
+          "dtype": "str",
+          "null_pct": 96.7
+        },
+        {
+          "name": "tackle_with_assist_2_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "tackle_with_assist_2_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "tackle_with_assist_2_team",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "pass_defense_1_player_id",
+          "dtype": "str",
+          "null_pct": 95.2
+        },
+        {
+          "name": "pass_defense_1_player_name",
+          "dtype": "str",
+          "null_pct": 95.2
+        },
+        {
+          "name": "pass_defense_2_player_id",
+          "dtype": "str",
+          "null_pct": 99.8
+        },
+        {
+          "name": "pass_defense_2_player_name",
+          "dtype": "str",
+          "null_pct": 99.8
+        },
+        {
+          "name": "fumbled_1_team",
+          "dtype": "str",
+          "null_pct": 98.7
+        },
+        {
+          "name": "fumbled_1_player_id",
+          "dtype": "str",
+          "null_pct": 98.7
+        },
+        {
+          "name": "fumbled_1_player_name",
+          "dtype": "str",
+          "null_pct": 98.7
+        },
+        {
+          "name": "fumbled_2_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fumbled_2_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fumbled_2_team",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fumble_recovery_1_team",
+          "dtype": "str",
+          "null_pct": 98.8
+        },
+        {
+          "name": "fumble_recovery_1_yards",
+          "dtype": "float64",
+          "null_pct": 98.8
+        },
+        {
+          "name": "fumble_recovery_1_player_id",
+          "dtype": "str",
+          "null_pct": 98.8
+        },
+        {
+          "name": "fumble_recovery_1_player_name",
+          "dtype": "str",
+          "null_pct": 98.8
+        },
+        {
+          "name": "fumble_recovery_2_team",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fumble_recovery_2_yards",
+          "dtype": "float64",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fumble_recovery_2_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fumble_recovery_2_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "sack_player_id",
+          "dtype": "str",
+          "null_pct": 97.5
+        },
+        {
+          "name": "sack_player_name",
+          "dtype": "str",
+          "null_pct": 97.5
+        },
+        {
+          "name": "half_sack_1_player_id",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "half_sack_1_player_name",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "half_sack_2_player_id",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "half_sack_2_player_name",
+          "dtype": "str",
+          "null_pct": 99.7
+        },
+        {
+          "name": "return_team",
+          "dtype": "str",
+          "null_pct": 89.2
+        },
+        {
+          "name": "return_yards",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "penalty_team",
+          "dtype": "str",
+          "null_pct": 92.7
+        },
+        {
+          "name": "penalty_player_id",
+          "dtype": "str",
+          "null_pct": 93.3
+        },
+        {
+          "name": "penalty_player_name",
+          "dtype": "str",
+          "null_pct": 93.3
+        },
+        {
+          "name": "penalty_yards",
+          "dtype": "float64",
+          "null_pct": 92.7
+        },
+        {
+          "name": "replay_or_challenge",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "replay_or_challenge_result",
+          "dtype": "str",
+          "null_pct": 99.3
+        },
+        {
+          "name": "penalty_type",
+          "dtype": "str",
+          "null_pct": 92.7
+        },
+        {
+          "name": "defensive_two_point_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "defensive_two_point_conv",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "defensive_extra_point_attempt",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "defensive_extra_point_conv",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "safety_player_name",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "safety_player_id",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "season",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "cp",
+          "dtype": "float64",
+          "null_pct": 64.1
+        },
+        {
+          "name": "cpoe",
+          "dtype": "float64",
+          "null_pct": 64.1
+        },
+        {
+          "name": "series",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "series_success",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "series_result",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "order_sequence",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "start_time",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "time_of_day",
+          "dtype": "str",
+          "null_pct": 2.9
+        },
+        {
+          "name": "stadium",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "weather",
+          "dtype": "str",
+          "null_pct": 6.6
+        },
+        {
+          "name": "nfl_api_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "play_clock",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "play_deleted",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "play_type_nfl",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "special_teams_play",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "st_play_type",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "end_clock_time",
+          "dtype": "str",
+          "null_pct": 16.5
+        },
+        {
+          "name": "end_yard_line",
+          "dtype": "str",
+          "null_pct": 100.0
+        },
+        {
+          "name": "fixed_drive",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fixed_drive_result",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "drive_real_start_time",
+          "dtype": "str",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_play_count",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_time_of_possession",
+          "dtype": "str",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_first_downs",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_inside20",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_ended_with_score",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_quarter_start",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_quarter_end",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_yards_penalized",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_start_transition",
+          "dtype": "str",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_end_transition",
+          "dtype": "str",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_game_clock_start",
+          "dtype": "str",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_game_clock_end",
+          "dtype": "str",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_start_yard_line",
+          "dtype": "str",
+          "null_pct": 1.3
+        },
+        {
+          "name": "drive_end_yard_line",
+          "dtype": "str",
+          "null_pct": 1.3
+        },
+        {
+          "name": "drive_play_id_started",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "drive_play_id_ended",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "away_score",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "home_score",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "location",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "result",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "spread_line",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "total_line",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "div_game",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "roof",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "surface",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "temp",
+          "dtype": "float64",
+          "null_pct": 35.1
+        },
+        {
+          "name": "wind",
+          "dtype": "float64",
+          "null_pct": 35.1
+        },
+        {
+          "name": "home_coach",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "away_coach",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "stadium_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_stadium",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "aborted_play",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "success",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "passer",
+          "dtype": "str",
+          "null_pct": 54.7
+        },
+        {
+          "name": "passer_jersey_number",
+          "dtype": "float64",
+          "null_pct": 54.7
+        },
+        {
+          "name": "rusher",
+          "dtype": "str",
+          "null_pct": 70.2
+        },
+        {
+          "name": "rusher_jersey_number",
+          "dtype": "float64",
+          "null_pct": 68.7
+        },
+        {
+          "name": "receiver",
+          "dtype": "str",
+          "null_pct": 61.9
+        },
+        {
+          "name": "receiver_jersey_number",
+          "dtype": "float64",
+          "null_pct": 61.6
+        },
+        {
+          "name": "pass",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rush",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "first_down",
+          "dtype": "float64",
+          "null_pct": 3.1
+        },
+        {
+          "name": "special",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "play",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passer_id",
+          "dtype": "str",
+          "null_pct": 54.7
+        },
+        {
+          "name": "rusher_id",
+          "dtype": "str",
+          "null_pct": 70.2
+        },
+        {
+          "name": "receiver_id",
+          "dtype": "str",
+          "null_pct": 61.9
+        },
+        {
+          "name": "name",
+          "dtype": "str",
+          "null_pct": 24.9
+        },
+        {
+          "name": "jersey_number",
+          "dtype": "float64",
+          "null_pct": 25.9
+        },
+        {
+          "name": "id",
+          "dtype": "str",
+          "null_pct": 24.9
+        },
+        {
+          "name": "fantasy_player_name",
+          "dtype": "str",
+          "null_pct": 32.6
+        },
+        {
+          "name": "fantasy_player_id",
+          "dtype": "str",
+          "null_pct": 32.6
+        },
+        {
+          "name": "fantasy",
+          "dtype": "str",
+          "null_pct": 29.6
+        },
+        {
+          "name": "fantasy_id",
+          "dtype": "str",
+          "null_pct": 29.6
+        },
+        {
+          "name": "out_of_bounds",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "home_opening_kickoff",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "qb_epa",
+          "dtype": "float64",
+          "null_pct": 1.2
+        },
+        {
+          "name": "xyac_epa",
+          "dtype": "float64",
+          "null_pct": 66.6
+        },
+        {
+          "name": "xyac_mean_yardage",
+          "dtype": "float64",
+          "null_pct": 66.6
+        },
+        {
+          "name": "xyac_median_yardage",
+          "dtype": "float64",
+          "null_pct": 66.6
+        },
+        {
+          "name": "xyac_success",
+          "dtype": "float64",
+          "null_pct": 66.6
+        },
+        {
+          "name": "xyac_fd",
+          "dtype": "float64",
+          "null_pct": 66.6
+        },
+        {
+          "name": "xpass",
+          "dtype": "float64",
+          "null_pct": 23.9
+        },
+        {
+          "name": "pass_oe",
+          "dtype": "float64",
+          "null_pct": 26.1
+        }
+      ]
+    },
+    "player_stats": {
+      "name": "player_stats",
+      "available": true,
+      "rows": 38405,
+      "column_count": 150,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "columns": [
+        {
+          "name": "player_id",
+          "dtype": "str",
+          "null_pct": 0.1
+        },
+        {
+          "name": "player_name",
+          "dtype": "str",
+          "null_pct": 0.1
+        },
+        {
+          "name": "player_display_name",
+          "dtype": "str",
+          "null_pct": 0.1
+        },
+        {
+          "name": "position",
+          "dtype": "str",
+          "null_pct": 0.1
+        },
+        {
+          "name": "position_group",
+          "dtype": "str",
+          "null_pct": 0.1
+        },
+        {
+          "name": "headshot_url",
+          "dtype": "str",
+          "null_pct": 0.1
+        },
+        {
+          "name": "season",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "week",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "season_type",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "opponent_team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "completions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "attempts",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_interceptions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sacks_suffered",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sack_yards_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sack_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sack_fumbles_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_air_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_yards_after_catch",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_first_downs",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_epa",
+          "dtype": "float64",
+          "null_pct": 96.4
+        },
+        {
+          "name": "passing_cpoe",
+          "dtype": "float64",
+          "null_pct": 96.4
+        },
+        {
+          "name": "passing_2pt_conversions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pacr",
+          "dtype": "float64",
+          "null_pct": 96.4
+        },
+        {
+          "name": "passing_10",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_16",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_40",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "carries",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_fumbles_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_first_downs",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_epa",
+          "dtype": "float64",
+          "null_pct": 87.7
+        },
+        {
+          "name": "rushing_2pt_conversions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_10",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_12",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_40",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receptions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "targets",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_fumbles_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_air_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_yards_after_catch",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_first_downs",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_epa",
+          "dtype": "float64",
+          "null_pct": 76.6
+        },
+        {
+          "name": "receiving_2pt_conversions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_10",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_16",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_40",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "racr",
+          "dtype": "float64",
+          "null_pct": 76.7
+        },
+        {
+          "name": "target_share",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "air_yards_share",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "wopr",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "special_teams_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_solo",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_with_assist",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackle_assists",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_for_loss",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_for_loss_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_fumbles_forced",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_sacks",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_sack_yards",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_qb_hits",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_interceptions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_interception_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_pass_defended",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_safeties",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_punt_blocks",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_pat_blocks",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_fg_blocks",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_2pt_atts",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_2pt_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "misc_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_own",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_yards_own",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_opp",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_yards_opp",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "penalties",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "penalty_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_forced_by_opp",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_not_forced",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_out_of_bounds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_total",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_lost_total",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "punt_returns",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "punt_return_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "kickoff_returns",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "kickoff_return_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_long",
+          "dtype": "float64",
+          "null_pct": 97.5
+        },
+        {
+          "name": "fg_pct",
+          "dtype": "float64",
+          "null_pct": 97.4
+        },
+        {
+          "name": "fg_made_0_19",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_20_29",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_30_39",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_40_49",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_50_59",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_60_",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_0_19",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_20_29",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_30_39",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_40_49",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_50_59",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_60_",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_list",
+          "dtype": "str",
+          "null_pct": 97.5
+        },
+        {
+          "name": "fg_missed_list",
+          "dtype": "str",
+          "null_pct": 99.3
+        },
+        {
+          "name": "fg_blocked_list",
+          "dtype": "str",
+          "null_pct": 99.9
+        },
+        {
+          "name": "fg_made_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_blocked_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_missed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_pct",
+          "dtype": "float64",
+          "null_pct": 97.3
+        },
+        {
+          "name": "gwfg_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_missed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_long",
+          "dtype": "float64",
+          "null_pct": 97.1
+        },
+        {
+          "name": "pt_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_inside_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_out_of_bounds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_downed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_touchback",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_fair_caught",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_returned",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_return_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_return_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_net_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fantasy_points",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fantasy_points_ppr",
+          "dtype": "float64",
+          "null_pct": 0.0
+        }
+      ]
+    },
+    "team_stats": {
+      "name": "team_stats",
+      "available": true,
+      "rows": 1140,
+      "column_count": 138,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "columns": [
+        {
+          "name": "season",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "week",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "season_type",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "opponent_team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "completions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "attempts",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_interceptions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sacks_suffered",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sack_yards_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sack_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "sack_fumbles_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_air_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_yards_after_catch",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_first_downs",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_cpoe",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_2pt_conversions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_10",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_16",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "passing_40",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "carries",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_fumbles_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_first_downs",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_2pt_conversions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_10",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_12",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "rushing_40",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receptions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "targets",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_fumbles_lost",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_air_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_yards_after_catch",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_first_downs",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_epa",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_2pt_conversions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_10",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_16",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "receiving_40",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "special_teams_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_solo",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_with_assist",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackle_assists",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_for_loss",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tackles_for_loss_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_fumbles_forced",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_sacks",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_sack_yards",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_qb_hits",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_interceptions",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_interception_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_pass_defended",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_fumbles",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_safeties",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_punt_blocks",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_pat_blocks",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_fg_blocks",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_2pt_atts",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "def_2pt_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "misc_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_own",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_yards_own",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_opp",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_yards_opp",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumble_recovery_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "penalties",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "penalty_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "timeouts",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_forced_by_opp",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_not_forced",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_out_of_bounds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_total",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fumbles_lost_total",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "punt_returns",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "punt_return_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "kickoff_returns",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "kickoff_return_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_long",
+          "dtype": "float64",
+          "null_pct": 16.9
+        },
+        {
+          "name": "fg_pct",
+          "dtype": "float64",
+          "null_pct": 11.1
+        },
+        {
+          "name": "fg_made_0_19",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_20_29",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_30_39",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_40_49",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_50_59",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_60_",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_0_19",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_20_29",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_30_39",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_40_49",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_50_59",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_60_",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_made_list",
+          "dtype": "str",
+          "null_pct": 16.9
+        },
+        {
+          "name": "fg_missed_list",
+          "dtype": "str",
+          "null_pct": 76.6
+        },
+        {
+          "name": "fg_blocked_list",
+          "dtype": "str",
+          "null_pct": 96.3
+        },
+        {
+          "name": "fg_made_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_missed_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "fg_blocked_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_missed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pat_pct",
+          "dtype": "float64",
+          "null_pct": 9.3
+        },
+        {
+          "name": "gwfg_made",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_missed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gwfg_distance",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_att",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_blocked",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_long",
+          "dtype": "float64",
+          "null_pct": 2.6
+        },
+        {
+          "name": "pt_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_inside_20",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_out_of_bounds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_downed",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_touchback",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_fair_caught",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_returned",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_return_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_return_tds",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pt_net_yards",
+          "dtype": "int32",
+          "null_pct": 0.0
+        }
+      ]
+    },
+    "injuries": {
+      "name": "injuries",
+      "available": true,
+      "rows": 12283,
+      "column_count": 17,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "columns": [
+        {
+          "name": "season",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_type",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "week",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "gsis_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "position",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "full_name",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "first_name",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "last_name",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "report_primary_injury",
+          "dtype": "str",
+          "null_pct": 54.3
+        },
+        {
+          "name": "report_secondary_injury",
+          "dtype": "str",
+          "null_pct": 96.3
+        },
+        {
+          "name": "report_status",
+          "dtype": "str",
+          "null_pct": 54.3
+        },
+        {
+          "name": "practice_primary_injury",
+          "dtype": "str",
+          "null_pct": 0.7
+        },
+        {
+          "name": "practice_secondary_injury",
+          "dtype": "str",
+          "null_pct": 92.3
+        },
+        {
+          "name": "practice_status",
+          "dtype": "str",
+          "null_pct": 0.4
+        },
+        {
+          "name": "date_modified",
+          "dtype": "datetime64[us, UTC]",
+          "null_pct": 49.4
+        },
+        {
+          "name": "season_type",
+          "dtype": "str",
+          "null_pct": 50.6
+        }
+      ]
+    },
+    "snap_counts": {
+      "name": "snap_counts",
+      "available": true,
+      "rows": 53228,
+      "column_count": 16,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "columns": [
+        {
+          "name": "game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pfr_game_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "season",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "game_type",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "week",
+          "dtype": "int32",
+          "null_pct": 0.0
+        },
+        {
+          "name": "player",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "pfr_player_id",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "position",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "team",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "opponent",
+          "dtype": "str",
+          "null_pct": 0.0
+        },
+        {
+          "name": "offense_snaps",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "offense_pct",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "defense_snaps",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "defense_pct",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "st_snaps",
+          "dtype": "float64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "st_pct",
+          "dtype": "float64",
+          "null_pct": 0.0
+        }
+      ]
+    },
+    "rosters_weekly": {
+      "name": "rosters_weekly",
+      "available": false,
+      "rows": 0,
+      "columns": []
+    },
+    "depth_charts": {
+      "name": "depth_charts",
+      "available": true,
+      "rows": 591527,
+      "column_count": 26,
+      "seasons": [
+        2024,
+        2025
+      ],
+      "columns": [
+        {
+          "name": "season",
+          "dtype": "int64",
+          "null_pct": 0.0
+        },
+        {
+          "name": "club_code",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "week",
+          "dtype": "float64",
+          "null_pct": 93.7
+        },
+        {
+          "name": "game_type",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "depth_team",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "last_name",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "first_name",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "football_name",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "formation",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "gsis_id",
+          "dtype": "str",
+          "null_pct": 0.9
+        },
+        {
+          "name": "jersey_number",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "position",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "elias_id",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "depth_position",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "full_name",
+          "dtype": "str",
+          "null_pct": 93.7
+        },
+        {
+          "name": "dt",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "team",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "player_name",
+          "dtype": "str",
+          "null_pct": 6.4
+        },
+        {
+          "name": "espn_id",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_grp_id",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_grp",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_id",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_name",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_abb",
+          "dtype": "str",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_slot",
+          "dtype": "float64",
+          "null_pct": 6.3
+        },
+        {
+          "name": "pos_rank",
+          "dtype": "float64",
+          "null_pct": 6.3
+        }
+      ]
+    }
+  },
+  "espn_live": {
+    "scoreboard": {
+      "available": true,
+      "season": {
+        "type": 2,
+        "year": 2026
+      },
+      "week": {
+        "number": 12
+      },
+      "events_count": 16,
+      "sample_games": [
+        {
+          "name": "GB @ LAR",
+          "date": "2026-11-26T01:00Z",
+          "status": "Final",
+          "home": "LAR",
+          "away": "GB",
+          "venue": "SoFi Stadium"
+        },
+        {
+          "name": "CHI @ DET",
+          "date": "2026-11-26T18:00Z",
+          "status": "Final",
+          "home": "DET",
+          "away": "CHI",
+          "venue": "Ford Field"
+        },
+        {
+          "name": "PHI @ DAL",
+          "date": "2026-11-26T21:30Z",
+          "status": "Final",
+          "home": "DAL",
+          "away": "PHI",
+          "venue": "AT&T Stadium"
+        },
+        {
+          "name": "KC @ BUF",
+          "date": "2026-11-27T01:20Z",
+          "status": "Final",
+          "home": "BUF",
+          "away": "KC",
+          "venue": "Highmark Stadium"
+        },
+        {
+          "name": "DEN @ PIT",
+          "date": "2026-11-27T20:00Z",
+          "status": "Final",
+          "home": "PIT",
+          "away": "DEN",
+          "venue": "Acrisure Stadium"
+        }
+      ]
+    },
+    "teams_and_injuries": {
+      "available": true,
+      "teams_count": 32,
+      "sample_team": {
+        "id": "22",
+        "abbreviation": "ARI",
+        "displayName": "Arizona Cardinals",
+        "shortDisplayName": "Cardinals"
+      },
+      "sample_injuries_count": 25,
+      "sample_injuries": [
+        {
+          "team": "ARI",
+          "player": "Zachary Carter",
+          "position": "DT",
+          "status": "Injured Reserve",
+          "short_comment": "Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",
+          "date": "2026-11-28T02:25Z"
+        },
+        {
+          "team": "ARI",
+          "player": "Jon Gaines II",
+          "position": "G",
+          "status": "Out",
+          "short_comment": "Gaines (ankle) is out for Sunday's game versus Washington, Josh Weinfuss of ESPN.com reports.",
+          "date": "2026-11-28T01:57Z"
+        },
+        {
+          "team": "ARI",
+          "player": "Hunter Long",
+          "position": "TE",
+          "status": "Questionable",
+          "short_comment": "Long (ankle) is questionable for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",
+          "date": "2026-11-28T00:53Z"
+        },
+        {
+          "team": "ARI",
+          "player": "Jeremiyah Love",
+          "position": "RB",
+          "status": "Injured Reserve",
+          "short_comment": "Head coach Mike LaFleur said Friday that he has no update on Love (ankle), who is eligible to come off injured reserve following Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",
+          "date": "2026-11-27T18:12Z"
+        },
+        {
+          "team": "ARI",
+          "player": "Josh Johnson",
+          "position": "QB",
+          "status": "Active",
+          "short_comment": "Coach Mike LaFleur has ruled out Carson Beck (back) for Sunday's game against the Commanders, which sets the stage for Johnson to start the contest, Darren Urban of the Cardinals' official site reports.",
+          "date": "2026-11-27T17:40Z"
+        }
+      ]
+    }
+  }
+}

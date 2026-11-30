@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 144" fill="none">
+  <defs>
+    <linearGradient id="shieldBorder" x1="16" y1="8" x2="112" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+    <linearGradient id="topField" x1="64" y1="12" x2="64" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="bottomField" x1="20" y1="66" x2="108" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="ballGrad" x1="48" y1="26" x2="80" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d97706" />
+      <stop offset="55%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <clipPath id="innerShield">
+      <path d="M64 12 C82 22, 100 22, 112 18 L112 68 C112 102, 88 122, 64 132 C40 122, 16 102, 16 68 L16 18 C28 22, 46 22, 64 12 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Shield Crest -->
+  <path
+    d="M64 5 C84 16, 104 16, 118 11 L118 69 C118 107, 91 128, 64 139 C37 128, 10 107, 10 69 L10 11 C24 16, 44 16, 64 5 Z"
+    fill="#0b1120"
+    stroke="url(#shieldBorder)"
+    stroke-width="4.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Two-Tone Shield -->
+  <g clip-path="url(#innerShield)">
+    <rect x="10" y="10" width="108" height="58" fill="url(#topField)" />
+    <rect x="10" y="66" width="108" height="72" fill="url(#bottomField)" />
+    <rect x="10" y="63" width="108" height="4.5" fill="#f8fafc" />
+  </g>
+
+  <!-- 4 Pro-Shield Stars -->
+  <g fill="#e2e8f0" opacity="0.92">
+    <polygon points="30,30 31.4,33.5 35,33.8 32.2,36.1 33.1,39.6 30,37.7 26.9,39.6 27.8,36.1 25,33.8 28.6,33.5" />
+    <polygon points="35,47 36.1,49.8 39,50 36.8,51.9 37.5,54.7 35,53.2 32.5,54.7 33.2,51.9 31,50 33.9,49.8" />
+    <polygon points="98,30 99.4,33.5 103,33.8 100.2,36.1 101.1,39.6 98,37.7 94.9,39.6 95.8,36.1 93,33.8 96.6,33.5" />
+    <polygon points="93,47 94.1,49.8 97,50 94.8,51.9 95.5,54.7 93,53.2 90.5,54.7 91.2,51.9 89,50 91.9,49.8" />
+  </g>
+
+  <!-- Tilted Football with White Laces -->
+  <g transform="translate(64, 41) rotate(-26)">
+    <ellipse cx="0" cy="0" rx="19" ry="11.5" fill="url(#ballGrad)" stroke="#f8fafc" stroke-width="2.2" />
+    <path d="M-11.5 -8.5 C-9.5 -3, -9.5 3, -11.5 8.5" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" />
+    <path d="M11.5 -8.5 C9.5 -3, 9.5 3, 11.5 8.5" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" />
+    <line x1="-6.5" y1="0" x2="6.5" y2="0" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <line x1="-4" y1="-3" x2="-4" y2="3" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="0" y1="-3.3" x2="0" y2="3.3" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+    <line x1="4" y1="-3" x2="4" y2="3" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+  </g>
+
+  <!-- Bold Interlocking "MM" Monogram for MonsterMatchup -->
+  <path
+    d="M25 108 L25 75 L35 75 L46 90 L57 75 L66 75 L66 108 L57 108 L57 88 L46 103 L35 88 L35 108 Z"
+    fill="#ffffff"
+    stroke="#0f172a"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M62 108 L62 75 L72 75 L83 90 L94 75 L103 75 L103 108 L94 108 L94 88 L83 103 L72 88 L72 108 Z"
+    fill="#4ade80"
+    stroke="#0f172a"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+</svg>
