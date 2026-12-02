@@ -10,7 +10,7 @@
     ],
     "val_season": 2024,
     "test_2025_rows": 570,
-    "test_2026_rows": 336
+    "test_2026_rows": 358
   },
   "validation_2024": {
     "naive_mean": {
@@ -31,35 +31,35 @@
     },
     "ridge": {
       "games": 285,
-      "team_score_mae": 7.154,
+      "team_score_mae": 7.153,
       "team_score_rmse": 8.995,
-      "spread_margin_mae": 9.91,
-      "total_points_mae": 9.816,
+      "spread_margin_mae": 9.909,
+      "total_points_mae": 9.817,
       "winner_accuracy": 70.18
     },
     "hist_gb": {
       "games": 285,
-      "team_score_mae": 7.272,
-      "team_score_rmse": 9.14,
-      "spread_margin_mae": 10.109,
-      "total_points_mae": 9.917,
-      "winner_accuracy": 66.67
+      "team_score_mae": 7.269,
+      "team_score_rmse": 9.138,
+      "spread_margin_mae": 10.101,
+      "total_points_mae": 9.942,
+      "winner_accuracy": 67.37
     },
     "lightgbm": {
       "games": 285,
-      "team_score_mae": 7.303,
-      "team_score_rmse": 9.226,
-      "spread_margin_mae": 10.089,
-      "total_points_mae": 10.038,
-      "winner_accuracy": 68.77
+      "team_score_mae": 7.268,
+      "team_score_rmse": 9.164,
+      "spread_margin_mae": 10.075,
+      "total_points_mae": 9.962,
+      "winner_accuracy": 69.47
     },
     "blend_ridge_lgbm": {
       "games": 285,
-      "team_score_mae": 7.17,
-      "team_score_rmse": 9.024,
-      "spread_margin_mae": 9.917,
-      "total_points_mae": 9.823,
-      "winner_accuracy": 70.53
+      "team_score_mae": 7.159,
+      "team_score_rmse": 9.01,
+      "spread_margin_mae": 9.914,
+      "total_points_mae": 9.802,
+      "winner_accuracy": 69.82
     }
   },
   "ablation_2024": {
@@ -73,10 +73,10 @@
     },
     "ridge_with_players": {
       "games": 285,
-      "team_score_mae": 7.154,
+      "team_score_mae": 7.153,
       "team_score_rmse": 8.995,
-      "spread_margin_mae": 9.91,
-      "total_points_mae": 9.816,
+      "spread_margin_mae": 9.909,
+      "total_points_mae": 9.817,
       "winner_accuracy": 70.18
     }
   },
@@ -85,17 +85,17 @@
       "games": 285,
       "team_score_mae": 7.444,
       "team_score_rmse": 9.212,
-      "spread_margin_mae": 9.836,
-      "total_points_mae": 10.628,
+      "spread_margin_mae": 9.835,
+      "total_points_mae": 10.631,
       "winner_accuracy": 63.73
     },
     "blend_ridge_lgbm": {
       "games": 285,
-      "team_score_mae": 7.443,
-      "team_score_rmse": 9.222,
-      "spread_margin_mae": 9.882,
-      "total_points_mae": 10.64,
-      "winner_accuracy": 64.08
+      "team_score_mae": 7.436,
+      "team_score_rmse": 9.218,
+      "spread_margin_mae": 9.863,
+      "total_points_mae": 10.65,
+      "winner_accuracy": 64.44
     },
     "vegas_benchmark": {
       "games": 285,
@@ -108,102 +108,102 @@
   },
   "test_backtest_2026_ytd": {
     "ridge": {
-      "games": 168,
-      "team_score_mae": 7.452,
-      "team_score_rmse": 9.119,
-      "spread_margin_mae": 9.745,
-      "total_points_mae": 10.907,
-      "winner_accuracy": 67.07
+      "games": 179,
+      "team_score_mae": 7.35,
+      "team_score_rmse": 9.005,
+      "spread_margin_mae": 9.655,
+      "total_points_mae": 10.696,
+      "winner_accuracy": 67.42
     },
     "blend_ridge_lgbm": {
-      "games": 168,
-      "team_score_mae": 7.45,
-      "team_score_rmse": 9.127,
-      "spread_margin_mae": 9.763,
-      "total_points_mae": 10.87,
-      "winner_accuracy": 65.87
+      "games": 179,
+      "team_score_mae": 7.369,
+      "team_score_rmse": 9.026,
+      "spread_margin_mae": 9.704,
+      "total_points_mae": 10.682,
+      "winner_accuracy": 66.29
     },
     "vegas_benchmark": {
-      "games": 168,
-      "team_score_mae": 7.353,
-      "team_score_rmse": 8.944,
-      "spread_margin_mae": 9.435,
-      "total_points_mae": 10.571,
-      "winner_accuracy": 68.26
+      "games": 179,
+      "team_score_mae": 7.26,
+      "team_score_rmse": 8.868,
+      "spread_margin_mae": 9.31,
+      "total_points_mae": 10.455,
+      "winner_accuracy": 68.54
     }
   },
   "top_ridge_drivers": [
     {
       "feature": "is_home",
-      "coef": 0.759
+      "coef": 0.7464
     },
     {
       "feature": "team_qb_rating",
-      "coef": 0.6145
+      "coef": 0.6282
     },
     {
       "feature": "pts_matchup_ewm16",
-      "coef": 0.5978
-    },
-    {
-      "feature": "team_off_success_rate_ewm16",
-      "coef": 0.5399
+      "coef": 0.6034
     },
     {
       "feature": "team_off_missing_value",
-      "coef": -0.5395
+      "coef": -0.5381
     },
     {
       "feature": "opp_points_against_ewm16",
-      "coef": 0.5365
+      "coef": 0.5371
+    },
+    {
+      "feature": "team_off_success_rate_ewm16",
+      "coef": 0.5354
     },
     {
       "feature": "team_qb_rating_delta",
-      "coef": 0.5069
+      "coef": 0.515
     },
     {
       "feature": "net_availability_edge",
-      "coef": 0.5051
+      "coef": 0.5098
     },
     {
       "feature": "temp_clean",
-      "coef": 0.472
+      "coef": 0.4718
     },
     {
       "feature": "team_qb_starts_prior",
-      "coef": 0.4343
-    },
-    {
-      "feature": "opp_returning_def_value",
-      "coef": -0.3808
+      "coef": 0.4348
     },
     {
       "feature": "team_sacks_suffered_ewm6",
-      "coef": -0.3691
+      "coef": -0.3838
     },
     {
-      "feature": "matchup_neutral_epa_edge",
-      "coef": 0.349
-    },
-    {
-      "feature": "wind_clean",
-      "coef": -0.3483
+      "feature": "opp_returning_def_value",
+      "coef": -0.3807
     },
     {
       "feature": "team_missing_starters_off",
-      "coef": 0.3464
+      "coef": 0.3518
+    },
+    {
+      "feature": "wind_clean",
+      "coef": -0.3502
+    },
+    {
+      "feature": "matchup_neutral_epa_edge",
+      "coef": 0.35
     },
     {
       "feature": "team_points_for_ewm16",
-      "coef": 0.3324
+      "coef": 0.3386
     },
     {
       "feature": "team_neutral_off_epa_ewm16",
-      "coef": 0.3182
+      "coef": 0.3214
     },
     {
-      "feature": "rest_diff",
-      "coef": 0.3123
+      "feature": "team_pass_epa_per_att_ewm6",
+      "coef": -0.3054
     }
   ]
 }
