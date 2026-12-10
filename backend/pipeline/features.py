@@ -528,9 +528,10 @@ def _compute_player_availability_features(
     team_avail["returning_def_value"] = (prev_def_miss - team_avail["def_missing_value"]).clip(lower=0.0)
 
     # Latest player value table for live app predictions & player In/Out toggling
+    # Group by player_key ONLY so traded / free-agent players appear ONLY on their current team
     latest_snaps = (
         sc.sort_values("sort_key")
-        .groupby(["team", "player_key"], as_index=False)
+        .groupby("player_key", as_index=False)
         .last()[
             [
                 "team", "player", "player_key", "position", "season", "week",
@@ -550,9 +551,9 @@ def _compute_player_availability_features(
     )
     latest_players["def_impact"] = latest_players["def_value"]
 
-    # Keep only active recent-season players (last 2 seasons in dataset)
+    # Keep ONLY players who have appeared in the current active season (no stale prior-season rosters)
     max_s = int(latest_players["season"].max())
-    latest_players = latest_players[latest_players["season"] >= max_s - 1].reset_index(drop=True)
+    latest_players = latest_players[latest_players["season"] == max_s].reset_index(drop=True)
 
     return team_avail, latest_players
 
