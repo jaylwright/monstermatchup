@@ -10,7 +10,7 @@
     ],
     "val_season": 2024,
     "test_2025_rows": 570,
-    "test_2026_rows": 386
+    "test_2026_rows": 448
   },
   "validation_2024": {
     "naive_mean": {
@@ -39,27 +39,27 @@
     },
     "hist_gb": {
       "games": 285,
-      "team_score_mae": 7.266,
-      "team_score_rmse": 9.154,
-      "spread_margin_mae": 10.059,
-      "total_points_mae": 10.005,
+      "team_score_mae": 7.259,
+      "team_score_rmse": 9.136,
+      "spread_margin_mae": 10.085,
+      "total_points_mae": 9.939,
       "winner_accuracy": 66.67
     },
     "lightgbm": {
       "games": 285,
-      "team_score_mae": 7.248,
-      "team_score_rmse": 9.145,
-      "spread_margin_mae": 10.045,
-      "total_points_mae": 9.935,
-      "winner_accuracy": 70.53
+      "team_score_mae": 7.271,
+      "team_score_rmse": 9.172,
+      "spread_margin_mae": 10.059,
+      "total_points_mae": 9.98,
+      "winner_accuracy": 67.37
     },
     "blend_ridge_lgbm": {
       "games": 285,
-      "team_score_mae": 7.153,
-      "team_score_rmse": 9.004,
-      "spread_margin_mae": 9.903,
-      "total_points_mae": 9.796,
-      "winner_accuracy": 69.12
+      "team_score_mae": 7.16,
+      "team_score_rmse": 9.01,
+      "spread_margin_mae": 9.908,
+      "total_points_mae": 9.81,
+      "winner_accuracy": 69.82
     }
   },
   "ablation_2024": {
@@ -86,16 +86,16 @@
       "team_score_mae": 7.444,
       "team_score_rmse": 9.212,
       "spread_margin_mae": 9.835,
-      "total_points_mae": 10.63,
+      "total_points_mae": 10.629,
       "winner_accuracy": 63.73
     },
     "blend_ridge_lgbm": {
       "games": 285,
-      "team_score_mae": 7.441,
-      "team_score_rmse": 9.223,
-      "spread_margin_mae": 9.863,
-      "total_points_mae": 10.646,
-      "winner_accuracy": 64.44
+      "team_score_mae": 7.434,
+      "team_score_rmse": 9.212,
+      "spread_margin_mae": 9.861,
+      "total_points_mae": 10.635,
+      "winner_accuracy": 63.73
     },
     "vegas_benchmark": {
       "games": 285,
@@ -108,102 +108,102 @@
   },
   "test_backtest_2026_ytd": {
     "ridge": {
-      "games": 193,
-      "team_score_mae": 7.472,
-      "team_score_rmse": 9.128,
-      "spread_margin_mae": 9.725,
-      "total_points_mae": 10.82,
+      "games": 224,
+      "team_score_mae": 7.46,
+      "team_score_rmse": 9.173,
+      "spread_margin_mae": 9.669,
+      "total_points_mae": 10.771,
       "winner_accuracy": 66.67
     },
     "blend_ridge_lgbm": {
-      "games": 193,
-      "team_score_mae": 7.497,
-      "team_score_rmse": 9.144,
-      "spread_margin_mae": 9.789,
-      "total_points_mae": 10.805,
+      "games": 224,
+      "team_score_mae": 7.462,
+      "team_score_rmse": 9.171,
+      "spread_margin_mae": 9.682,
+      "total_points_mae": 10.733,
       "winner_accuracy": 66.67
     },
     "vegas_benchmark": {
-      "games": 193,
-      "team_score_mae": 7.301,
-      "team_score_rmse": 8.902,
-      "spread_margin_mae": 9.324,
-      "total_points_mae": 10.516,
-      "winner_accuracy": 67.71
+      "games": 224,
+      "team_score_mae": 7.252,
+      "team_score_rmse": 8.912,
+      "spread_margin_mae": 9.344,
+      "total_points_mae": 10.388,
+      "winner_accuracy": 67.12
     }
   },
   "top_ridge_drivers": [
     {
       "feature": "is_home",
-      "coef": 0.7724
-    },
-    {
-      "feature": "team_qb_rating",
-      "coef": 0.6324
+      "coef": 0.782
     },
     {
       "feature": "pts_matchup_ewm16",
-      "coef": 0.6022
+      "coef": 0.6081
+    },
+    {
+      "feature": "team_qb_rating",
+      "coef": 0.5752
     },
     {
       "feature": "opp_points_against_ewm16",
-      "coef": 0.5504
+      "coef": 0.5568
     },
     {
       "feature": "team_off_missing_value",
-      "coef": -0.5434
+      "coef": -0.5393
     },
     {
       "feature": "team_off_success_rate_ewm16",
-      "coef": 0.5383
-    },
-    {
-      "feature": "net_availability_edge",
-      "coef": 0.5175
+      "coef": 0.5261
     },
     {
       "feature": "team_qb_rating_delta",
-      "coef": 0.5035
+      "coef": 0.5212
+    },
+    {
+      "feature": "net_availability_edge",
+      "coef": 0.5041
     },
     {
       "feature": "temp_clean",
-      "coef": 0.4714
+      "coef": 0.4708
     },
     {
       "feature": "team_qb_starts_prior",
-      "coef": 0.3811
-    },
-    {
-      "feature": "team_sacks_suffered_ewm6",
-      "coef": -0.3627
+      "coef": 0.4422
     },
     {
       "feature": "opp_returning_def_value",
-      "coef": -0.3621
+      "coef": -0.3671
     },
     {
       "feature": "wind_clean",
-      "coef": -0.3485
+      "coef": -0.3437
     },
     {
       "feature": "matchup_neutral_epa_edge",
-      "coef": 0.3478
-    },
-    {
-      "feature": "team_missing_starters_off",
-      "coef": 0.3409
+      "coef": 0.3262
     },
     {
       "feature": "team_points_for_ewm16",
-      "coef": 0.3252
+      "coef": 0.3258
     },
     {
-      "feature": "team_neutral_off_epa_ewm16",
-      "coef": 0.3127
+      "feature": "team_sacks_suffered_ewm6",
+      "coef": -0.3254
     },
     {
-      "feature": "rest_diff",
-      "coef": 0.3051
+      "feature": "team_missing_starters_off",
+      "coef": 0.3045
+    },
+    {
+      "feature": "outdoor_wind_pass_penalty",
+      "coef": -0.2984
+    },
+    {
+      "feature": "team_qb_injury_flag",
+      "coef": 0.2941
     }
   ]
 }
