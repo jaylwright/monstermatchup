@@ -13,24 +13,32 @@ export function downloadMatchupCard({ prediction, weather, awayName, homeName })
   canvas.height = 630;
   const ctx = canvas.getContext('2d');
 
-  // Background gradient
+  // Background gradient (Red, White & Blue Pro Broadcast)
   const bg = ctx.createLinearGradient(0, 0, 1200, 630);
-  bg.addColorStop(0, '#0f172a');
-  bg.addColorStop(0.5, '#13203d');
-  bg.addColorStop(1, '#0b1120');
+  bg.addColorStop(0, '#091533');
+  bg.addColorStop(0.5, '#0d1d47');
+  bg.addColorStop(1, '#071024');
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, 1200, 630);
 
+  // Top Red-White-Blue stripe
+  const rwb = ctx.createLinearGradient(28, 0, 1172, 0);
+  rwb.addColorStop(0, '#dc2626');
+  rwb.addColorStop(0.5, '#ffffff');
+  rwb.addColorStop(1, '#2563eb');
+  ctx.fillStyle = rwb;
+  ctx.fillRect(28, 28, 1144, 6);
+
   // Subtle card border
-  ctx.strokeStyle = '#334155';
+  ctx.strokeStyle = '#263f73';
   ctx.lineWidth = 3;
   ctx.strokeRect(28, 28, 1144, 574);
 
   // Header brand
-  ctx.fillStyle = '#f8fafc';
+  ctx.fillStyle = '#ffffff';
   ctx.font = '800 34px Inter, Arial, sans-serif';
   ctx.fillText('Monster', 64, 92);
-  ctx.fillStyle = '#4ade80';
+  ctx.fillStyle = '#ef4444';
   ctx.fillText('Matchup', 206, 92);
 
   ctx.fillStyle = '#94a3b8';

@@ -17,6 +17,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from .pipeline.fetch import fetch_espn_scoreboard, fetch_espn_team_injuries, fetch_espn_teams
+from .pipeline.playoffs import compute_2026_standings, simulate_playoffs
 from .pipeline.predict import MatchupPredictor
 from .pipeline.stadiums import NFL_STADIUMS, TEAM_NAMES, get_stadium_weather
 from .storage import (
@@ -553,6 +554,14 @@ class SponsorInquiryRequest(BaseModel):
     message: str
 
 
+class PlayoffSimRequest(BaseModel):
+    picks: dict[str, str] = Field(default_factory=dict)
+    home_field_boost: float = Field(default=0.0, ge=-2.0, le=3.5)
+    chaos_level: float = Field(default=1.0, ge=0.4, le=1.8)
+    weather_mode: str = Field(default="normal")
+    n_sims: int = Field(default=1000, ge=200, le=3000)
+
+
 class _ChatRoomManager:
     def __init__(self) -> None:
         self.rooms: dict[str, set[WebSocket]] = defaultdict(set)
@@ -597,6 +606,24 @@ def submit_sponsor_inquiry(req: SponsorInquiryRequest) -> dict[str, Any]:
         return add_sponsor_inquiry(req.name, req.company, req.email, req.message)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
+
+
+@app.get("/api/playoffs/standings")
+def playoff_standings() -> dict[str, Any]:
+    return compute_2026_standings(_get_schedule_2026())
+
+
+@app.post("/api/playoffs/simulate")
+def run_playoff_simulation(req: PlayoffSimRequest) -> dict[str, Any]:
+    return simulate_playoffs(
+        predictor=_get_predictor(),
+        sched_df=_get_schedule_2026(),
+        picks=req.picks,
+        home_field_boost=req.home_field_boost,
+        chaos_level=req.chaos_level,
+        weather_mode=req.weather_mode,
+        n_sims=req.n_sims,
+    )
 
 
 @app.get("/api/chat/{room_id}")

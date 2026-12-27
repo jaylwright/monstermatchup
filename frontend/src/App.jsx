@@ -10,6 +10,7 @@ import {
   RotateCcw,
   ShieldAlert,
   TrendingUp,
+  Trophy,
   Wind,
   Zap,
 } from 'lucide-react';
@@ -17,6 +18,7 @@ import { downloadMatchupCard } from './shareCard.js';
 import { TEAM_COLORS } from './teamColors.js';
 import MatchupChat from './MatchupChat.jsx';
 import SignupSheet from './SignupSheet.jsx';
+import PlayoffSimulator from './PlayoffSimulator.jsx';
 
 const STATUS_CYCLE = {
   Playing: 'Questionable',
@@ -265,6 +267,12 @@ export default function App() {
             onClick={() => setActiveTab('predictor')}
           >
             <Zap size={15} /> Matchup Simulator
+          </button>
+          <button
+            className={`tab-btn ${activeTab === 'playoffs' ? 'active' : ''}`}
+            onClick={() => setActiveTab('playoffs')}
+          >
+            <Trophy size={15} /> Playoff Simulator
           </button>
           <button
             className={`tab-btn ${activeTab === 'history' ? 'active' : ''}`}
@@ -762,6 +770,8 @@ export default function App() {
           {/* Live Per-Game Matchup Fan Chat */}
           <MatchupChat awayTeam={awayTeam} homeTeam={homeTeam} teams={teams} />
         </>
+      ) : activeTab === 'playoffs' ? (
+        <PlayoffSimulator />
       ) : (
         /* Past Games Time Machine Tab */
         <>
